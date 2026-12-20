@@ -7,7 +7,7 @@ model=ChatGroq(model="openai/gpt-oss-120b",temperature=0.7)
 chat_history=[]
 template=ChatPromptTemplate([('system','You are a helpful AI Assistant'),
                     MessagesPlaceholder('chat_history'),
-                 
+
                  ]
                 )
 while(True):
